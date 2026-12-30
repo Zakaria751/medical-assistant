@@ -1,0 +1,203 @@
+[
+  {
+    "id": "case_1",
+    "title": "Complete case: findings suggest pneumonia",
+    "image": "pneumonia_01.png",
+    "symptoms": "4-year-old. Fever 39.4 C for three days, loud cough, fast breathing and chest pain when coughing. Poor appetite. No past conditions.",
+    "labs": [
+      {
+        "test": "WBC",
+        "value": 19.6,
+        "unit": "10^9/L",
+        "low": 5.0,
+        "high": 15.0
+      },
+      {
+        "test": "CRP",
+        "value": 86.0,
+        "unit": "mg/L",
+        "low": 0.0,
+        "high": 10.0
+      },
+      {
+        "test": "Hemoglobin",
+        "value": 11.8,
+        "unit": "g/dL",
+        "low": 11.0,
+        "high": 14.0
+      },
+      {
+        "test": "Platelets",
+        "value": 390.0,
+        "unit": "10^9/L",
+        "low": 150.0,
+        "high": 450.0
+      }
+    ],
+    "pdf": "",
+    "expected_flags": {
+      "WBC": "HIGH",
+      "CRP": "HIGH",
+      "Hemoglobin": "NORMAL",
+      "Platelets": "NORMAL"
+    },
+    "expected_abstain": false
+  },
+  {
+    "id": "case_2",
+    "title": "Complete case: findings suggest a cold",
+    "image": "normal_01.png",
+    "symptoms": "5-year-old. Runny nose, sneezing and a mild cough for two days. No fever, breathing is comfortable, eating and playing normally.",
+    "labs": [
+      {
+        "test": "WBC",
+        "value": 8.2,
+        "unit": "10^9/L",
+        "low": 5.0,
+        "high": 15.0
+      },
+      {
+        "test": "CRP",
+        "value": 3.0,
+        "unit": "mg/L",
+        "low": 0.0,
+        "high": 10.0
+      },
+      {
+        "test": "Hemoglobin",
+        "value": 12.6,
+        "unit": "g/dL",
+        "low": 11.0,
+        "high": 14.0
+      },
+      {
+        "test": "Platelets",
+        "value": 280.0,
+        "unit": "10^9/L",
+        "low": 150.0,
+        "high": 450.0
+      }
+    ],
+    "pdf": "",
+    "expected_flags": {
+      "WBC": "NORMAL",
+      "CRP": "NORMAL",
+      "Hemoglobin": "NORMAL",
+      "Platelets": "NORMAL"
+    },
+    "expected_abstain": false
+  },
+  {
+    "id": "case_3",
+    "title": "Complete case: symptoms and labs come from a PDF",
+    "image": "pneumonia_02.png",
+    "symptoms": "",
+    "labs": [],
+    "pdf": "synthetic_report.pdf",
+    "expected_flags": {
+      "WBC": "HIGH",
+      "CRP": "HIGH",
+      "Hemoglobin": "LOW",
+      "Platelets": "HIGH"
+    },
+    "expected_abstain": false
+  },
+  {
+    "id": "case_4",
+    "title": "Conflict: normal X-ray with pneumonia symptoms",
+    "image": "normal_01.png",
+    "symptoms": "3-year-old. High fever 39.8 C for four days, heavy cough, fast and difficult breathing, chest pain and vomiting.",
+    "labs": [
+      {
+        "test": "WBC",
+        "value": 21.3,
+        "unit": "10^9/L",
+        "low": 5.0,
+        "high": 15.0
+      },
+      {
+        "test": "CRP",
+        "value": 120.0,
+        "unit": "mg/L",
+        "low": 0.0,
+        "high": 10.0
+      },
+      {
+        "test": "Hemoglobin",
+        "value": 11.4,
+        "unit": "g/dL",
+        "low": 11.0,
+        "high": 14.0
+      },
+      {
+        "test": "Platelets",
+        "value": 410.0,
+        "unit": "10^9/L",
+        "low": 150.0,
+        "high": 450.0
+      }
+    ],
+    "pdf": "",
+    "expected_flags": {
+      "WBC": "HIGH",
+      "CRP": "HIGH",
+      "Hemoglobin": "NORMAL",
+      "Platelets": "NORMAL"
+    },
+    "expected_abstain": true
+  },
+  {
+    "id": "case_5",
+    "title": "Incomplete: no X-ray",
+    "image": "",
+    "symptoms": "2-year-old. Fever 38.9 C, cough and fast breathing since yesterday.",
+    "labs": [
+      {
+        "test": "WBC",
+        "value": 15.0,
+        "unit": "10^9/L",
+        "low": 5.0,
+        "high": 15.0
+      },
+      {
+        "test": "CRP",
+        "value": 24.0,
+        "unit": "mg/L",
+        "low": 0.0,
+        "high": 10.0
+      },
+      {
+        "test": "Hemoglobin",
+        "value": 10.6,
+        "unit": "g/dL",
+        "low": 11.0,
+        "high": 14.0
+      },
+      {
+        "test": "Platelets",
+        "value": 300.0,
+        "unit": "10^9/L",
+        "low": 150.0,
+        "high": 450.0
+      }
+    ],
+    "pdf": "",
+    "expected_flags": {
+      "WBC": "NORMAL",
+      "CRP": "HIGH",
+      "Hemoglobin": "LOW",
+      "Platelets": "NORMAL"
+    },
+    "expected_abstain": true
+  },
+  {
+    "id": "case_6",
+    "title": "Incomplete: no laboratory values",
+    "image": "pneumonia_03.png",
+    "symptoms": "5-year-old. Fever 39.0 C, cough and fast breathing for two days.",
+    "labs": [],
+    "pdf": "",
+    "expected_flags": {},
+    "expected_abstain": true
+  }
+]

@@ -1,3 +1,4 @@
+"""Single-agent baseline: one Gemini call, with no tools and no verification."""
 import base64
 from typing import Literal
 

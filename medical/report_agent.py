@@ -1,3 +1,4 @@
+"""Report agent: consolidates the verified results, or abstains."""
 from pydantic import BaseModel, Field
 
 from medical.llm import ModelUnavailable, call_llm

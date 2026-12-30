@@ -1,3 +1,4 @@
+"""Orchestrator: reads the inputs, plans the work and routes the agents."""
 from typing import Literal
 
 from pydantic import BaseModel, Field
@@ -50,4 +51,5 @@ def orchestrator(state):
 
 
 def route_agents(state):
+    """Conditional routing: start only the planned agents, in parallel."""
     return state["plan"]["agents"] or ["verification_agent"]

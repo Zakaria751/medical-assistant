@@ -1,3 +1,4 @@
+"""Verification agent: finds conflicts, asks for a second look and decides when to abstain."""
 from typing import Literal
 
 from pydantic import BaseModel, Field
@@ -27,6 +28,7 @@ PROMPT = """You verify the results of other agents in an educational pediatric c
 
 
 def missing_inputs(state) -> list[str]:
+    """Validation function: which of the three modalities has no usable result."""
     missing = []
     if not state.get("image_findings"):
         missing.append("No chest X-ray was analysed.")
@@ -40,6 +42,7 @@ def missing_inputs(state) -> list[str]:
 
 
 def has_conflict(state) -> bool:
+    """Validation function: compare the latest X-ray label with the symptoms."""
     if not state.get("image_findings") or not state.get("clinical"):
         return False
     pair = (state["image_findings"][-1]["label"], state["clinical"]["pneumonia_suspected"])
@@ -94,4 +97,5 @@ def verification_agent(state):
 
 
 def route_verification(state):
+    """Conditional routing: loop back for a second look, or continue to the report."""
     return state["verification"]["next"]

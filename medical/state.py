@@ -1,8 +1,10 @@
+"""Shared state that every agent reads from and writes to."""
 import operator
 from typing import Annotated, TypedDict
 
 
 def merge_evidence(old: list, new: list) -> list:
+    """Add new articles to the evidence list without repeating a PMID."""
     known = {article["pmid"] for article in old}
     return old + [article for article in new if article["pmid"] not in known]
 

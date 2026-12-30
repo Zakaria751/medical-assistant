@@ -1,3 +1,4 @@
+"""Online model access: Groq and Gemini through LangChain, with cache, retry and fallback."""
 import hashlib
 import json
 import re
@@ -39,6 +40,7 @@ def build_model(provider: str, name: str):
 
 
 def wait_time(error: Exception, attempt: int) -> float:
+    """Seconds to wait before a retry. Uses the time the API asks for when it gives one."""
     headers = getattr(getattr(error, "response", None), "headers", None) or {}
     if headers.get("retry-after"):
         return float(headers["retry-after"])
@@ -47,6 +49,7 @@ def wait_time(error: Exception, attempt: int) -> float:
 
 
 def is_retryable(error: Exception) -> bool:
+    """Bad keys and bad requests fail the same way every time, so they are not retried."""
     code = getattr(error, "status_code", None) or getattr(error, "code", None)
     if code is None:
         match = re.search(r"\b(4\d\d|5\d\d)\b", str(error))
@@ -55,6 +58,11 @@ def is_retryable(error: Exception) -> bool:
 
 
 def call_llm(agent, system, content, calls, schema=None, tools=None, models=TEXT_MODELS):
+    """Call a model and record the call.
+
+    With `schema` it returns a validated Pydantic object.
+    With `tools` it returns the tool calls that the model decided to make.
+    """
     key = json.dumps([models, system, content, schema and schema.model_json_schema(),
                       tools and [tool.name for tool in tools]], default=str)
     cache_file = CACHE_DIR / f"{hashlib.sha256(key.encode()).hexdigest()}.json"

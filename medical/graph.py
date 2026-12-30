@@ -1,3 +1,4 @@
+"""LangGraph workflow that connects the agents."""
 from langgraph.graph import END, START, StateGraph
 
 from medical.clinical_agent import clinical_agent
@@ -29,6 +30,7 @@ def build_graph():
 
 
 def summarise_calls(calls: list[dict]) -> dict:
+    """Token usage and tool-call success rate of one run."""
     tools = [call for call in calls if call["type"] == "tool"]
     return {"tokens": sum(call["tokens"] for call in calls),
             "tool_calls": len(tools),
