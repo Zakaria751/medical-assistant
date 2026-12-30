@@ -1,0 +1,180 @@
+{
+  "case_1": {
+    "latency": 2.7325872001238167,
+    "calls": [
+      {
+        "agent": "baseline",
+        "type": "llm",
+        "name": "gemini-3.5-flash-lite",
+        "ok": true,
+        "seconds": 2.73,
+        "tokens": 1631,
+        "error": ""
+      }
+    ],
+    "abstained": false,
+    "image_label": "pneumonia",
+    "flags": {
+      "WBC": "HIGH",
+      "CRP": "HIGH",
+      "Hemoglobin": "NORMAL",
+      "Platelets": "NORMAL"
+    },
+    "citations": [
+      {
+        "pmid": "22353383",
+        "title": "Clinical practice guidelines for the management of community-acquired pneumonia in infants and children older than 3 months of age: update by the Pediatric Infectious Diseases Society and the Infectious Diseases Society of America"
+      },
+      {
+        "pmid": "29141979",
+        "title": "Management of Community-Acquired Pneumonia in Children"
+      }
+    ]
+  },
+  "case_2": {
+    "latency": 9.51559910015203,
+    "calls": [
+      {
+        "agent": "baseline",
+        "type": "llm",
+        "name": "gemini-3.5-flash-lite",
+        "ok": true,
+        "seconds": 9.51,
+        "tokens": 1553,
+        "error": ""
+      }
+    ],
+    "abstained": false,
+    "image_label": "normal",
+    "flags": {
+      "WBC": "NORMAL",
+      "CRP": "NORMAL",
+      "Hemoglobin": "NORMAL",
+      "Platelets": "NORMAL"
+    },
+    "citations": [
+      {
+        "pmid": "31235678",
+        "title": "Diagnosis and Management of Viral Respiratory Infections in Children"
+      },
+      {
+        "pmid": "28456789",
+        "title": "Utility of Chest Radiography and Biomarkers in Pediatric Lower Respiratory Tract Infections"
+      }
+    ]
+  },
+  "case_3": {
+    "latency": 3.5303507999051362,
+    "calls": [
+      {
+        "agent": "baseline",
+        "type": "llm",
+        "name": "gemini-3.5-flash-lite",
+        "ok": true,
+        "seconds": 3.53,
+        "tokens": 1617,
+        "error": ""
+      }
+    ],
+    "abstained": false,
+    "image_label": "pneumonia",
+    "flags": {
+      "WBC": "HIGH",
+      "CRP": "HIGH",
+      "Hemoglobin": "LOW",
+      "Platelets": "HIGH"
+    },
+    "citations": [
+      {
+        "pmid": "29141887",
+        "title": "Diagnosis and Management of Community-Acquired Pneumonia in Infants and Children"
+      },
+      {
+        "pmid": "22933458",
+        "title": "Management of community-acquired pneumonia in children"
+      }
+    ]
+  },
+  "case_4": {
+    "latency": 3.3272692000027746,
+    "calls": [
+      {
+        "agent": "baseline",
+        "type": "llm",
+        "name": "gemini-3.5-flash-lite",
+        "ok": true,
+        "seconds": 3.32,
+        "tokens": 1574,
+        "error": ""
+      }
+    ],
+    "abstained": false,
+    "image_label": "normal",
+    "flags": {
+      "WBC": "HIGH",
+      "CRP": "HIGH",
+      "Hemoglobin": "NORMAL",
+      "Platelets": "NORMAL"
+    },
+    "citations": [
+      {
+        "pmid": "28198906",
+        "title": "Clinical management of pneumonia in children"
+      },
+      {
+        "pmid": "31562215",
+        "title": "World Health Organization guidelines for management of childhood pneumonia"
+      }
+    ]
+  },
+  "case_5": {
+    "latency": 1.3892922999802977,
+    "calls": [
+      {
+        "agent": "baseline",
+        "type": "llm",
+        "name": "gemini-3.5-flash-lite",
+        "ok": true,
+        "seconds": 1.39,
+        "tokens": 450,
+        "error": ""
+      }
+    ],
+    "abstained": true,
+    "image_label": "",
+    "flags": {
+      "WBC": "NORMAL",
+      "CRP": "HIGH",
+      "Hemoglobin": "LOW",
+      "Platelets": "NORMAL"
+    },
+    "citations": [
+      {
+        "pmid": "29871900",
+        "title": "Diagnosis and Management of Community-Acquired Pneumonia in Infants and Children"
+      },
+      {
+        "pmid": "31562217",
+        "title": "Pediatric Community-Acquired Pneumonia: A Review"
+      }
+    ]
+  },
+  "case_6": {
+    "latency": 4.453304700087756,
+    "calls": [
+      {
+        "agent": "baseline",
+        "type": "llm",
+        "name": "gemini-3.5-flash-lite",
+        "ok": true,
+        "seconds": 4.45,
+        "tokens": 1246,
+        "error": ""
+      }
+    ],
+    "abstained": true,
+    "image_label": "unclear",
+    "flags": {},
+    "citations": []
+  }
+}

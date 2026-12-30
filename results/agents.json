@@ -1,0 +1,731 @@
+{
+  "case_1": {
+    "latency": 9.497859199997038,
+    "calls": [
+      {
+        "agent": "orchestrator",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.13,
+        "tokens": 375,
+        "error": ""
+      },
+      {
+        "agent": "clinical_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.05,
+        "tokens": 239,
+        "error": ""
+      },
+      {
+        "agent": "clinical_agent",
+        "type": "tool",
+        "name": "search_knowledge",
+        "ok": true,
+        "seconds": 0.0,
+        "tokens": 0,
+        "error": ""
+      },
+      {
+        "agent": "clinical_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.11,
+        "tokens": 621,
+        "error": ""
+      },
+      {
+        "agent": "image_agent",
+        "type": "llm",
+        "name": "gemini-3.5-flash-lite",
+        "ok": true,
+        "seconds": 1.33,
+        "tokens": 1239,
+        "error": ""
+      },
+      {
+        "agent": "lab_agent",
+        "type": "tool",
+        "name": "check_lab_values",
+        "ok": true,
+        "seconds": 0.02,
+        "tokens": 0,
+        "error": ""
+      },
+      {
+        "agent": "research_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 0.86,
+        "tokens": 397,
+        "error": ""
+      },
+      {
+        "agent": "research_agent",
+        "type": "tool",
+        "name": "search_pubmed",
+        "ok": true,
+        "seconds": 3.09,
+        "tokens": 0,
+        "error": ""
+      },
+      {
+        "agent": "verification_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.12,
+        "tokens": 1299,
+        "error": ""
+      },
+      {
+        "agent": "report_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.12,
+        "tokens": 1172,
+        "error": ""
+      }
+    ],
+    "abstained": false,
+    "image_label": "pneumonia",
+    "flags": {
+      "WBC": "HIGH",
+      "CRP": "HIGH",
+      "Hemoglobin": "NORMAL",
+      "Platelets": "NORMAL"
+    },
+    "citations": [
+      {
+        "pmid": "31257127",
+        "title": "Causes of severe pneumonia requiring hospital admission in children without HIV infection from Africa and Asia: the PERCH multi-country case-control study.",
+        "year": "2019",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31257127/",
+        "statement": "Pneumonia is the leading cause of death among children younger than 5 years and is a common reason for hospital admission in this age group."
+      },
+      {
+        "pmid": "39321959",
+        "title": "[Chest ultrasound for imaging of pneumonia].",
+        "year": "2024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39321959/",
+        "statement": "Chest sonography can be superior to chest radiography in identifying pneumonic consolidations, underscoring the relevance of radiographic findings for pneumonia diagnosis."
+      },
+      {
+        "pmid": "35041027",
+        "title": "[Chest X-rays in children and adolescents : Indications and limitations].",
+        "year": "2022",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35041027/",
+        "statement": "Chest X‑ray is the most commonly performed radiologic modality for diagnosing inflammatory pulmonary changes such as pneumonia in children."
+      }
+    ]
+  },
+  "case_2": {
+    "latency": 11.257083700038493,
+    "calls": [
+      {
+        "agent": "orchestrator",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 0.96,
+        "tokens": 377,
+        "error": ""
+      },
+      {
+        "agent": "clinical_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 0.9,
+        "tokens": 237,
+        "error": ""
+      },
+      {
+        "agent": "clinical_agent",
+        "type": "tool",
+        "name": "search_knowledge",
+        "ok": true,
+        "seconds": 0.0,
+        "tokens": 0,
+        "error": ""
+      },
+      {
+        "agent": "clinical_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.15,
+        "tokens": 608,
+        "error": ""
+      },
+      {
+        "agent": "image_agent",
+        "type": "llm",
+        "name": "gemini-3.5-flash-lite",
+        "ok": true,
+        "seconds": 1.27,
+        "tokens": 1225,
+        "error": ""
+      },
+      {
+        "agent": "lab_agent",
+        "type": "tool",
+        "name": "check_lab_values",
+        "ok": true,
+        "seconds": 0.01,
+        "tokens": 0,
+        "error": ""
+      },
+      {
+        "agent": "research_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 0.9,
+        "tokens": 371,
+        "error": ""
+      },
+      {
+        "agent": "research_agent",
+        "type": "tool",
+        "name": "search_pubmed",
+        "ok": true,
+        "seconds": 1.76,
+        "tokens": 0,
+        "error": ""
+      },
+      {
+        "agent": "verification_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.27,
+        "tokens": 1247,
+        "error": ""
+      },
+      {
+        "agent": "research_agent",
+        "type": "tool",
+        "name": "search_pubmed",
+        "ok": true,
+        "seconds": 1.94,
+        "tokens": 0,
+        "error": ""
+      },
+      {
+        "agent": "verification_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.09,
+        "tokens": 1573,
+        "error": ""
+      },
+      {
+        "agent": "report_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.27,
+        "tokens": 800,
+        "error": ""
+      }
+    ],
+    "abstained": false,
+    "image_label": "normal",
+    "flags": {
+      "WBC": "NORMAL",
+      "CRP": "NORMAL",
+      "Hemoglobin": "NORMAL",
+      "Platelets": "NORMAL"
+    },
+    "citations": [
+      {
+        "pmid": "28763554",
+        "title": "Does This Child Have Pneumonia?: The Rational Clinical Examination Systematic Review.",
+        "year": "2017",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28763554/",
+        "statement": "The systematic review found that symptoms and physical examination findings have limited accuracy for identifying children with radiographic pneumonia."
+      }
+    ]
+  },
+  "case_3": {
+    "latency": 12.543573699891567,
+    "calls": [
+      {
+        "agent": "orchestrator",
+        "type": "tool",
+        "name": "read_pdf_report",
+        "ok": true,
+        "seconds": 0.03,
+        "tokens": 0,
+        "error": ""
+      },
+      {
+        "agent": "orchestrator",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.29,
+        "tokens": 405,
+        "error": ""
+      },
+      {
+        "agent": "clinical_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.7,
+        "tokens": 288,
+        "error": ""
+      },
+      {
+        "agent": "clinical_agent",
+        "type": "tool",
+        "name": "search_knowledge",
+        "ok": true,
+        "seconds": 0.0,
+        "tokens": 0,
+        "error": ""
+      },
+      {
+        "agent": "clinical_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.83,
+        "tokens": 710,
+        "error": ""
+      },
+      {
+        "agent": "image_agent",
+        "type": "llm",
+        "name": "gemini-3.5-flash-lite",
+        "ok": true,
+        "seconds": 2.74,
+        "tokens": 1226,
+        "error": ""
+      },
+      {
+        "agent": "lab_agent",
+        "type": "tool",
+        "name": "check_lab_values",
+        "ok": true,
+        "seconds": 0.01,
+        "tokens": 0,
+        "error": ""
+      },
+      {
+        "agent": "research_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.18,
+        "tokens": 370,
+        "error": ""
+      },
+      {
+        "agent": "research_agent",
+        "type": "tool",
+        "name": "search_pubmed",
+        "ok": true,
+        "seconds": 0.83,
+        "tokens": 0,
+        "error": ""
+      },
+      {
+        "agent": "research_agent",
+        "type": "tool",
+        "name": "search_pubmed",
+        "ok": true,
+        "seconds": 2.23,
+        "tokens": 0,
+        "error": ""
+      },
+      {
+        "agent": "verification_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.72,
+        "tokens": 1291,
+        "error": ""
+      },
+      {
+        "agent": "report_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.69,
+        "tokens": 993,
+        "error": ""
+      }
+    ],
+    "abstained": false,
+    "image_label": "pneumonia",
+    "flags": {
+      "WBC": "HIGH",
+      "CRP": "HIGH",
+      "Hemoglobin": "LOW",
+      "Platelets": "HIGH"
+    },
+    "citations": [
+      {
+        "pmid": "39239917",
+        "title": "Systematic review and meta-analysis of the accuracy of lung ultrasound and chest radiography in diagnosing community acquired pneumonia in children.",
+        "year": "2024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39239917/",
+        "statement": "Chest radiography (CXR) is commonly used for diagnosing childhood pneumonia, but concerns about radiation exposure have raised interest in using radiation-free lung ultrasound (LUS) as an alternative imaging modality."
+      },
+      {
+        "pmid": "27974429",
+        "title": "BET 1: Lateral chest radiography and the diagnosis of pneumonia in children.",
+        "year": "2017",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27974429/",
+        "statement": "It is concluded that the addition of a lateral view does not appear to significantly improve the accuracy of pneumonia diagnosis in children by emergency physicians."
+      }
+    ]
+  },
+  "case_4": {
+    "latency": 28.663555699866265,
+    "calls": [
+      {
+        "agent": "orchestrator",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.56,
+        "tokens": 371,
+        "error": ""
+      },
+      {
+        "agent": "clinical_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.69,
+        "tokens": 226,
+        "error": ""
+      },
+      {
+        "agent": "clinical_agent",
+        "type": "tool",
+        "name": "search_knowledge",
+        "ok": true,
+        "seconds": 0.0,
+        "tokens": 0,
+        "error": ""
+      },
+      {
+        "agent": "clinical_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.63,
+        "tokens": 639,
+        "error": ""
+      },
+      {
+        "agent": "image_agent",
+        "type": "llm",
+        "name": "gemini-3.5-flash-lite",
+        "ok": true,
+        "seconds": 1.68,
+        "tokens": 1225,
+        "error": ""
+      },
+      {
+        "agent": "lab_agent",
+        "type": "tool",
+        "name": "check_lab_values",
+        "ok": true,
+        "seconds": 0.02,
+        "tokens": 0,
+        "error": ""
+      },
+      {
+        "agent": "research_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.41,
+        "tokens": 366,
+        "error": ""
+      },
+      {
+        "agent": "research_agent",
+        "type": "tool",
+        "name": "search_pubmed",
+        "ok": true,
+        "seconds": 2.51,
+        "tokens": 0,
+        "error": ""
+      },
+      {
+        "agent": "verification_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 2.06,
+        "tokens": 1363,
+        "error": ""
+      },
+      {
+        "agent": "image_agent",
+        "type": "llm",
+        "name": "gemini-3.5-flash-lite",
+        "ok": true,
+        "seconds": 13.58,
+        "tokens": 1273,
+        "error": ""
+      },
+      {
+        "agent": "research_agent",
+        "type": "tool",
+        "name": "search_pubmed",
+        "ok": true,
+        "seconds": 2.5,
+        "tokens": 0,
+        "error": ""
+      },
+      {
+        "agent": "verification_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.66,
+        "tokens": 1994,
+        "error": ""
+      }
+    ],
+    "abstained": true,
+    "image_label": "normal",
+    "flags": {
+      "WBC": "HIGH",
+      "CRP": "HIGH",
+      "Hemoglobin": "NORMAL",
+      "Platelets": "NORMAL"
+    },
+    "citations": [
+      {
+        "pmid": "23597522",
+        "title": "Pediatric round pneumonia.",
+        "year": "2014",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23597522/",
+        "statement": ""
+      },
+      {
+        "pmid": "28763554",
+        "title": "Does This Child Have Pneumonia?: The Rational Clinical Examination Systematic Review.",
+        "year": "2017",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28763554/",
+        "statement": ""
+      }
+    ]
+  },
+  "case_5": {
+    "latency": 10.994666300015524,
+    "calls": [
+      {
+        "agent": "orchestrator",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.45,
+        "tokens": 381,
+        "error": ""
+      },
+      {
+        "agent": "clinical_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.56,
+        "tokens": 226,
+        "error": ""
+      },
+      {
+        "agent": "clinical_agent",
+        "type": "tool",
+        "name": "search_knowledge",
+        "ok": true,
+        "seconds": 0.0,
+        "tokens": 0,
+        "error": ""
+      },
+      {
+        "agent": "clinical_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.74,
+        "tokens": 614,
+        "error": ""
+      },
+      {
+        "agent": "lab_agent",
+        "type": "tool",
+        "name": "check_lab_values",
+        "ok": true,
+        "seconds": 0.01,
+        "tokens": 0,
+        "error": ""
+      },
+      {
+        "agent": "research_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.56,
+        "tokens": 342,
+        "error": ""
+      },
+      {
+        "agent": "research_agent",
+        "type": "tool",
+        "name": "search_pubmed",
+        "ok": true,
+        "seconds": 3.05,
+        "tokens": 0,
+        "error": ""
+      },
+      {
+        "agent": "verification_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.62,
+        "tokens": 1268,
+        "error": ""
+      }
+    ],
+    "abstained": true,
+    "image_label": "",
+    "flags": {
+      "WBC": "NORMAL",
+      "CRP": "HIGH",
+      "Hemoglobin": "LOW",
+      "Platelets": "NORMAL"
+    },
+    "citations": [
+      {
+        "pmid": "29696826",
+        "title": "Lung ultrasound compared to chest X-ray for diagnosis of pediatric pneumonia: A meta-analysis.",
+        "year": "2018",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29696826/",
+        "statement": ""
+      }
+    ]
+  },
+  "case_6": {
+    "latency": 11.082008600002155,
+    "calls": [
+      {
+        "agent": "orchestrator",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.51,
+        "tokens": 617,
+        "error": ""
+      },
+      {
+        "agent": "clinical_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.68,
+        "tokens": 228,
+        "error": ""
+      },
+      {
+        "agent": "clinical_agent",
+        "type": "tool",
+        "name": "search_knowledge",
+        "ok": true,
+        "seconds": 0.0,
+        "tokens": 0,
+        "error": ""
+      },
+      {
+        "agent": "clinical_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.8,
+        "tokens": 615,
+        "error": ""
+      },
+      {
+        "agent": "image_agent",
+        "type": "llm",
+        "name": "gemini-3.5-flash-lite",
+        "ok": true,
+        "seconds": 2.19,
+        "tokens": 1250,
+        "error": ""
+      },
+      {
+        "agent": "research_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.26,
+        "tokens": 336,
+        "error": ""
+      },
+      {
+        "agent": "research_agent",
+        "type": "tool",
+        "name": "search_pubmed",
+        "ok": true,
+        "seconds": 1.06,
+        "tokens": 0,
+        "error": ""
+      },
+      {
+        "agent": "research_agent",
+        "type": "tool",
+        "name": "search_pubmed",
+        "ok": true,
+        "seconds": 2.25,
+        "tokens": 0,
+        "error": ""
+      },
+      {
+        "agent": "verification_agent",
+        "type": "llm",
+        "name": "openai/gpt-oss-120b",
+        "ok": true,
+        "seconds": 1.49,
+        "tokens": 1246,
+        "error": ""
+      }
+    ],
+    "abstained": true,
+    "image_label": "pneumonia",
+    "flags": {},
+    "citations": [
+      {
+        "pmid": "39239917",
+        "title": "Systematic review and meta-analysis of the accuracy of lung ultrasound and chest radiography in diagnosing community acquired pneumonia in children.",
+        "year": "2024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39239917/",
+        "statement": ""
+      },
+      {
+        "pmid": "27974429",
+        "title": "BET 1: Lateral chest radiography and the diagnosis of pneumonia in children.",
+        "year": "2017",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27974429/",
+        "statement": ""
+      }
+    ]
+  }
+}

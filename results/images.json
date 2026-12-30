@@ -1,0 +1,82 @@
+{
+  "normal_01.png": {
+    "true": "normal",
+    "predicted": "normal"
+  },
+  "normal_02.png": {
+    "true": "normal",
+    "predicted": "normal"
+  },
+  "normal_03.png": {
+    "true": "normal",
+    "predicted": "normal"
+  },
+  "normal_04.png": {
+    "true": "normal",
+    "predicted": "pneumonia"
+  },
+  "normal_05.png": {
+    "true": "normal",
+    "predicted": "normal"
+  },
+  "normal_06.png": {
+    "true": "normal",
+    "predicted": "pneumonia"
+  },
+  "normal_07.png": {
+    "true": "normal",
+    "predicted": "normal"
+  },
+  "normal_08.png": {
+    "true": "normal",
+    "predicted": "normal"
+  },
+  "normal_09.png": {
+    "true": "normal",
+    "predicted": "normal"
+  },
+  "normal_10.png": {
+    "true": "normal",
+    "predicted": "normal"
+  },
+  "pneumonia_01.png": {
+    "true": "pneumonia",
+    "predicted": "pneumonia"
+  },
+  "pneumonia_02.png": {
+    "true": "pneumonia",
+    "predicted": "pneumonia"
+  },
+  "pneumonia_03.png": {
+    "true": "pneumonia",
+    "predicted": "pneumonia"
+  },
+  "pneumonia_04.png": {
+    "true": "pneumonia",
+    "predicted": "pneumonia"
+  },
+  "pneumonia_05.png": {
+    "true": "pneumonia",
+    "predicted": "pneumonia"
+  },
+  "pneumonia_06.png": {
+    "true": "pneumonia",
+    "predicted": "pneumonia"
+  },
+  "pneumonia_07.png": {
+    "true": "pneumonia",
+    "predicted": "pneumonia"
+  },
+  "pneumonia_08.png": {
+    "true": "pneumonia",
+    "predicted": "pneumonia"
+  },
+  "pneumonia_09.png": {
+    "true": "pneumonia",
+    "predicted": "pneumonia"
+  },
+  "pneumonia_10.png": {
+    "true": "pneumonia",
+    "predicted": "pneumonia"
+  }
+}

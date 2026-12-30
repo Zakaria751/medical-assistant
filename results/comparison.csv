@@ -1,0 +1,9 @@
+,Multi-agent,Single-agent baseline
+Image F1 (cases),1.0,0.9
+Lab flag accuracy,1.0,1.0
+Citation correctness,1.0,0.0
+Abstention on incomplete/conflict cases,1.0,0.6666666666666666
+Correct abstain decision (all cases),1.0,0.8333333333333334
+Mean latency (s),14.006457866635174,4.158067216708635
+Mean tokens,5273.833333333333,1345.1666666666667
+Tool-call success rate,1.0,
